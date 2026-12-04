@@ -1,14 +1,95 @@
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La mia pagina HTML</title>
+    <title>Il Menù della Pizza</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8ed;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #c0392b;
+            font-size: 40px;
+        }
+
+        h2 {
+            color: #388e3c;
+        }
+
+        .menu {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .pizza {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        .pizza h2 {
+            margin-bottom: 10px;
+        }
+
+        .prezzo {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 30px;
+            color: #555;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Benvenuto!</h1>
-    <p>Questa è la mia prima pagina HTML.</p>
+    <h1>🍕 IL MENÙ DELLA PIZZA 🍕</h1>
+    <p>Il gusto della tradizione!</p>
+
+    <div class="menu">
+
+        <div class="pizza">
+            <h2>🍅 Margherita</h2>
+            <p>Pomodoro, mozzarella, basilico e olio extravergine d'oliva.</p>
+            <p class="prezzo">€ 6,00</p>
+        </div>
+
+        <div class="pizza">
+            <h2>🌶️ Diavola</h2>
+            <p>Pomodoro, mozzarella e salame piccante.</p>
+            <p class="prezzo">€ 8,00</p>
+        </div>
+
+        <div class="pizza">
+            <h2>💚 Pistacchiosa</h2>
+            <p>Crema di pistacchio, mozzarella, mortadella e granella di pistacchio.</p>
+            <p class="prezzo">€ 10,00</p>
+        </div>
+
+        <div class="pizza">
+            <h2>👑 Una Signora Pizza</h2>
+            <p>Crema di pistacchio, mozzarella, mortadella,
+            burrata fresca e granella di pistacchio.</p>
+            <p class="prezzo">€ 13,00</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <h3>❤️ Fatta con passione, servita con amore!</h3>
+    </footer>
 
 </body>
 </html>
